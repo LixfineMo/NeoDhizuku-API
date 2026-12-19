@@ -1,4 +1,4 @@
-# Dhizuku API
+# NeoDhizuku API
 
 [English](README.md) | [简体中文](README_zh_rCN.md) | 日本語
 
